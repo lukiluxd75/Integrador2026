@@ -1,0 +1,35 @@
+{
+  "name": "proyectointegrador",
+  "version": "1.0.0",
+  "description": "Sistema de gestion para la iglesia - Arquitectura de Microservicios",
+  "main": "index.js",
+  "scripts": {
+    "dev:microservices": "concurrently \"pnpm --filter auth-service dev\" \"pnpm --filter anuncios-service dev\" \"pnpm --filter contactos-service dev\" \"pnpm --filter eventos-service dev\" \"pnpm --filter ubicaciones-service dev\" \"pnpm --filter noticias-service dev\" \"pnpm --filter reservas-misas-service dev\" \"pnpm --filter lecturas-service dev\" \"pnpm --filter client start\"",
+    "client": "pnpm --filter client start",
+    "build": "pnpm --filter client build",
+    "install-deps": "pnpm install",
+    "auth": "pnpm --filter auth-service dev",
+    "anuncios": "pnpm --filter anuncios-service dev",
+    "contactos": "pnpm --filter contactos-service dev",
+    "eventos": "pnpm --filter eventos-service dev",
+    "ubicaciones": "pnpm --filter ubicaciones-service dev",
+    "noticias": "pnpm --filter noticias-service dev",
+    "reservas-misas": "pnpm --filter reservas-misas-service dev",
+    "lecturas": "pnpm --filter lecturas-service dev"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.14.4"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0",
+    "nodemon": "^2.0.22"
+  },
+  "packageManager": "pnpm@11.3.0+sha512.2c403d6594527287672b1f7056343a1f7c3634036a67ffabfcc2b3d7595d843768f8787148d1b57cf7956c90606bbd192857c363af19e96d2d0ec9ec5741d215"
+}
